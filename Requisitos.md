@@ -31,3 +31,32 @@ G24-09 | Migrações e Banco de Dados | Essencial | N/A (Infra) | RNF04: Persist
 <!--EndFragment-->
 </body>
 </html>
+
+**Detalhamento por "Story" (Subtarefas Técnicas)**
+
+**G24-01: Autenticação**
+Subtarefas:
+
+* Criação do AuthService e AuthController.
+
+* Implementação de bcrypt para hash de senhas.
+
+* Desenvolvimento das telas login.html e register.html.
+
+**G24-04: Gestão de Pedidos**
+Subtarefas:
+
+* Modelagem da tabela orders e order_items no banco.
+
+* Desenvolvimento do OrderService para cálculo de totais.
+
+* Criação da tela de gerenciamento de pedidos (orders.html).
+
+**G24-06: Analytics**
+Subtarefas:
+
+* Cálculo de balanço financeiro no AnalyticsService.
+
+* Integração com o frontend via dashboard.js.
+
+* Exibição de cards com indicadores de lucro e faturamento.
