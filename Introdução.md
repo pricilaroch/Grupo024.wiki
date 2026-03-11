@@ -1,4 +1,4 @@
-![alt](url)## **Descrição do Sistema**
+## **Descrição do Sistema**
 
 Esta plataforma é uma solução web responsiva projetada especificamente para transformar a gestão de pequenos produtores e microempreendedores individuais (MEI). O sistema atua como um facilitador da transição do controle manual (cadernos e planilhas) para uma gestão digital simplificada, focada em três pilares: Operação, Visibilidade Financeira e Vendas.
 
@@ -10,7 +10,7 @@ A motivação para este projeto nasceu da observação direta da realidade de pe
 
 Embora tradicionais, esses métodos geram uma lacuna na gestão: a dificuldade de consolidar dados para uma visualização clara dos resultados. Sem ferramentas apropriadas, o produtor muitas vezes não consegue identificar com rapidez se o trabalho realizado está gerando lucro real ou se há gargalos operacionais.
 
-Diante dessa necessidade de modernização, o software foi concebido como uma ponte para a transformação digital desses negócios. O foco central não é apenas o registro, mas o contro![alt](url)le visual[text](url) e a gestão inteligente, baseada em três pilares fundamentais:
+Diante dessa necessidade de modernização, o software foi concebido como uma ponte para a transformação digital desses negócios. O foco central não é apenas o registro, mas o controle visual e a gestão inteligente, baseada em três pilares fundamentais:
 
 * Visibilidade Operacional: Substituir a fragmentação de informações por um fluxo de trabalho organizado, facilitando o gerenciamento de pedidos e o acompanhamento da produção em tempo real.
 
