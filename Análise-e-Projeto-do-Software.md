@@ -403,15 +403,7 @@ classDiagram
         +string forma_pagamento
     }
 
-    class ExpenseData {
-        <<interface>>
-        +number id
-        +number user_id
-        +number valor
-        +string categoria
-        +string status
-        +string data_vencimento
-    }
+
 
     %% ════════════════════════════════════════
     %% INTERFACES DE REPOSITÓRIO
