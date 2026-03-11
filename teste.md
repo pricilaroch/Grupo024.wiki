@@ -1,3 +1,25 @@
+# 📋 Mapeamento de Histórias de Usuário e Requisitos
+
+A tabela abaixo apresenta o **mapeamento entre as histórias do Jira e os requisitos do sistema**, incluindo prioridade, requisitos funcionais e não funcionais associados.
+
+| ID Jira | Descrição da História | Prioridade | Requisito Funcional (RF) | Requisito Não Funcional (RNF) | Status |
+|--|--|--|--|--|--|
+| G24-01 | Ajustes iniciais do projeto | Alta | RF00: Configuração do Sistema | RNF06: Estrutura do Projeto | ✅ Entregue |
+| G24-06 | Como produtor, quero cadastrar meus itens e preços para padronização | Alta | RF02: Gestão de Produtos | RNF04: Persistência SQLite | ✅ Entregue |
+| G24-07 | Registro de pedidos vinculando clientes e produtos | Alta | RF04: Gestão de Encomendas | RNF03: Performance Fastify | ✅ Entregue |
+| G24-08 | Gerenciamento de Status de Produção | Alta | RF04: Fluxo de Produção | RNF03: Resposta da API | ✅ Entregue |
+| G24-09 | Registro de Fluxo de Caixa e Lucro Real | Alta | RF06: Controle Financeiro | RNF04: Confiabilidade | ✅ Entregue |
+| G24-10 | Como usuário típico eu gostaria de cadastrar o cliente | Alta | RF04: CRM de Clientes | RNF04: Integridade SQL | ✅ Entregue |
+| G24-11 | Dashboard de Encomendas e Previsões | Média | RF07: Analytics | RNF01: Interface Web | ✅ Entregue |
+| G24-12 | Entregas e WhatsApp: Dashboard mobile com acesso ao cliente. | Alta | RF07: Gestão de Entregas | RNF01: Mobile-First / UX | 🚧 Em desenvolvimento |
+| G24-13 | Relatório de Vendas: Acesso a histórico detalhado de vendas. | Média | RF05: Relatórios | RNF03: Processamento Server | 🚧 Em desenvolvimento |
+| G24-16 | Como usuário típico, eu gostaria de cadastrar na plataforma | Alta | RF01: Autenticação | RNF02: Segurança (Hash) | ✅ Entregue |
+| G24-23 | Como administrador, eu gostaria de aprovar produtores | Alta | RF01: Gestão Admin | RNF05: Segurança / Privacidade | ✅ Entregue |
+| G24-25 | Como usuário típico, eu gostaria de fazer login e verificação de status | Alta | RF01: Autenticação | RNF05: Controle de Acesso | ✅ Entregue |
+| G24-56 | Catálogo Público de Vitrine Digital | Média | RF03: Catálogo Público | RNF01: Responsividade | ✅ Entregue |
+
+---
+
 # 📦 Requisitos do Sistema
 
 Este documento apresenta as **Histórias de Usuário implementadas no projeto**, organizadas por Sprint, juntamente com seus **critérios de aceite**.
@@ -10,7 +32,7 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 ## 🟢 Sprint 1 — Fundação do Projeto
 
-### G24-1 — Ajustes Iniciais do Projeto
+### G24-01 — Ajustes Iniciais do Projeto
 
 **Descrição**
 
@@ -19,15 +41,17 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 **Critérios de Aceite**
 
-- **Cenário 1 — Estrutura do repositório**
-  - Dado que o repositório foi criado  
-  - Quando o desenvolvedor clonar o projeto  
-  - Então devem existir as pastas **frontend**, **backend** e **documentação**
+**Cenário 1 — Estrutura do repositório**
 
-- **Cenário 2 — Documentação inicial**
-  - Dado que o usuário acessa o repositório  
-  - Quando abrir o arquivo `README.md`  
-  - Então devem existir instruções de **instalação e execução**
+- Dado que o repositório foi criado  
+- Quando o desenvolvedor clonar o projeto  
+- Então devem existir as pastas **frontend**, **backend** e **documentação**
+
+**Cenário 2 — Documentação inicial**
+
+- Dado que o usuário acessa o repositório  
+- Quando abrir o arquivo `README.md`  
+- Então devem existir instruções de **instalação e execução**
 
 ---
 
@@ -42,15 +66,17 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 **Critérios de Aceite**
 
-- **Cenário 1 — Cadastro válido**
-  - Dado que o usuário preenche todos os campos obrigatórios  
-  - Quando clicar em **Cadastrar**  
-  - Então os dados devem ser salvos no sistema
+**Cenário 1 — Cadastro válido**
 
-- **Cenário 2 — Validação de e-mail**
-  - Dado que o e-mail já existe no banco  
-  - Quando o usuário tentar cadastrar novamente  
-  - Então o sistema deve impedir o cadastro
+- Dado que o usuário preenche todos os campos obrigatórios  
+- Quando clicar em **Cadastrar**  
+- Então os dados devem ser salvos no sistema
+
+**Cenário 2 — Validação de e-mail**
+
+- Dado que o e-mail já existe no banco  
+- Quando o usuário tentar cadastrar novamente  
+- Então o sistema deve impedir o cadastro
 
 ---
 
@@ -63,15 +89,17 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 **Critérios de Aceite**
 
-- **Cenário 1 — Aprovação**
-  - Dado que um produtor possui cadastro pendente  
-  - Quando o administrador clicar em **Aprovar**  
-  - Então o produtor deve receber permissão para usar o sistema
+**Cenário 1 — Aprovação**
 
-- **Cenário 2 — Rejeição**
-  - Dado que o cadastro não atende aos requisitos  
-  - Quando o administrador clicar em **Rejeitar**  
-  - Então o acesso deve permanecer bloqueado
+- Dado que um produtor possui cadastro pendente  
+- Quando o administrador clicar em **Aprovar**  
+- Então o produtor deve receber permissão para usar o sistema
+
+**Cenário 2 — Rejeição**
+
+- Dado que o cadastro não atende aos requisitos  
+- Quando o administrador clicar em **Rejeitar**  
+- Então o acesso deve permanecer bloqueado
 
 ---
 
@@ -84,35 +112,23 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 **Critérios de Aceite**
 
-- **Cenário 1 — Login com sucesso**
-  - Dado que o usuário possui credenciais válidas  
-  - Quando inserir e-mail e senha  
-  - Então deve ser redirecionado para o **dashboard**
+**Cenário 1 — Login com sucesso**
 
-- **Cenário 2 — Sessão ativa**
-  - Dado que o usuário está autenticado  
-  - Quando navegar entre páginas  
-  - Então a sessão deve ser mantida via **JWT**
+- Dado que o usuário possui credenciais válidas  
+- Quando inserir e-mail e senha  
+- Então deve ser redirecionado para o **dashboard**
+
+**Cenário 2 — Sessão ativa**
+
+- Dado que o usuário está autenticado  
+- Quando navegar entre páginas  
+- Então a sessão deve ser mantida via **JWT**
 
 ---
 
 # 🟠 Sprint 3 — Gestão de Pedidos
 
-### G24-10 — Cadastro de Clientes
-
-**Descrição**
-
-> Como **produtor**, eu quero **cadastrar meus clientes**  
-> para que **possa vincular pedidos a contatos específicos**.
-
-**Critérios de Aceite**
-
-- Cadastro de novos clientes com **nome e telefone**
-- Listagem de clientes para seleção durante criação de pedidos
-
----
-
-### G24-6 — Cadastro de Produtos
+### G24-06 — Cadastro de Itens e Preços
 
 **Descrição**
 
@@ -126,7 +142,7 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 ---
 
-### G24-7 — Registro de Pedidos
+### G24-07 — Registro de Pedidos
 
 **Descrição**
 
@@ -137,6 +153,20 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 - Pedido deve ser criado com **cliente e produtos**
 - O valor total deve ser **calculado automaticamente**
+
+---
+
+### G24-10 — Cadastro de Clientes
+
+**Descrição**
+
+> Como **produtor**, eu quero **cadastrar meus clientes**  
+> para que **possa vincular pedidos a contatos específicos**.
+
+**Critérios de Aceite**
+
+- Cadastro de novos clientes com **nome e telefone**
+- Listagem de clientes para seleção durante criação de pedidos
 
 ---
 
@@ -157,7 +187,7 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 ---
 
-### G24-56 — Catálogo Público
+### G24-56 — Catálogo Público de Vitrine Digital
 
 **Descrição**
 
@@ -172,7 +202,7 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 ---
 
-### G24-8 — Gerenciamento de Status de Produção
+### G24-08 — Gerenciamento de Status de Produção
 
 **Descrição**
 
@@ -190,7 +220,7 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 ---
 
-### G24-9 — Fluxo de Caixa
+### G24-09 — Fluxo de Caixa
 
 **Descrição**
 
@@ -226,5 +256,3 @@ Todas as histórias listadas abaixo foram **entregues durante o desenvolvimento 
 
 ## 🌐 Disponibilidade
 - Sistema acessível via web em qualquer dispositivo com internet
-
----
