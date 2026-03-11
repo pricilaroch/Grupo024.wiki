@@ -6,7 +6,7 @@ planejado inicialmente foi totalmente executado.
 DICA: Obtenha figuras do projeto no Jira (export, print screen, ...) para enriquecer 
 esta seção.
 
-### **Metodologia utilizada no desenvolvimento**
+## **Metodologia utilizada no desenvolvimento**
 
 O desenvolvimento do sistema foi organizado utilizando metodologia ágil com Scrum, dividindo o trabalho em Sprints. Dessa forma, as funcionalidades foram desenvolvidas de forma incremental ao longo do projeto.
 
@@ -18,7 +18,7 @@ Durante o projeto foram realizadas algumas cerimônias do Scrum, como Sprint Pla
 
 O acompanhamento das tarefas foi feito através do Jira, onde foram organizadas as histórias, Sprints e o progresso do projeto.
 
-### **Papéis dos Integrantes do Grupo**
+## **Papéis dos Integrantes do Grupo**
 
 Os integrantes do grupo dividiram as responsabilidades durante o desenvolvimento do sistema.
 
@@ -26,7 +26,7 @@ Um dos integrantes assumiu o papel de Product Owner (PO), sendo responsável por
 
 Os demais integrantes atuaram como desenvolvedores, trabalhando na implementação das funcionalidades do sistema, desenvolvimento da interface, integração com o banco de dados e organização das tarefas no Jira.
 
-### **Números do Projeto**
+## **Números do Projeto**
 
 O projeto foi desenvolvido em 4 Sprints com 19 histórias concluídas, 2 histórias não concluídas e uma sendo para excluir.
 Iniciando com a reunião de kick-off para definição do escopo e organização da equipe.
@@ -37,13 +37,13 @@ O acompanhamento das atividades foi feito no Jira, onde também é possível vis
 
 (Nesta seção serão inseridos os relatórios, gráficos e informações das Sprints extraídos do Jira.)
 
-### **Transbordo de Tarefas**
+## **Transbordo de Tarefas**
 
 Em alguns momentos, tarefas planejadas para uma Sprint não foram concluídas dentro do prazo e precisaram ser movidas para a Sprint seguinte. Esse processo é conhecido como transbordo de tarefas.
 
 Esses ajustes ocorreram principalmente devido à necessidade de correções, testes ou mudanças no desenvolvimento das funcionalidades.
 
-### **Backlog Inicial e Backlog Final**
+## **Backlog Inicial e Backlog Final**
 
 ### **Backlog inicial**
 
