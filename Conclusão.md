@@ -1,10 +1,10 @@
 ****Conclusão e Reflexões Finais:****
 
-A execução deste projeto, no âmbito da disciplina de Processo de Desenvolvimento de Software (PDS), foi uma experiência transformadora que permitiu a transição do campo teórico para a prática real da engenharia. Ao final deste ciclo, consolidamos lições valiosas e identificamos pontos de crescimento fundamentais para nossa formação em Sistemas de Informação.
+A execução deste projeto, no âmbito da disciplina de Processo de Desenvolvimento de Software (PDS), foi uma experiência transformadora que permitiu a transição do campo teórico para a prática real da Engenharia de Software. Ao final deste ciclo, consolidamos lições valiosas e identificamos pontos de crescimento fundamentais para nossa formação em Sistemas de Informação.
 
 ****Lições Aprendidas:**** 
 
-* Práticas de Engenharia de Software:A Mentalidade Ágil além da Teoria: A imersão nas metodologias ágeis nos mostrou que o Scrum não é apenas um conjunto de reuniões, mas uma cultura de adaptação. Vivenciar os ciclos de entrega nos deu uma visão clara de como o software evolui de forma incremental.
+* Práticas de Engenharia de Software e a Mentalidade Ágil além da Teoria: A imersão nas metodologias ágeis nos mostrou que o Scrum não é apenas um conjunto de reuniões, mas uma cultura de adaptação. Vivenciar os ciclos de entrega nos deu uma visão clara de como o software evolui de forma incremental.
 
 * A Importância da Granularidade: Um dos maiores aprendizados foi compreender que a qualidade do código começa na qualidade do planejamento. O mapeamento detalhado de subtarefas, embora complexo, provou ser o alicerce para evitar a paralisia do desenvolvimento e garantir a evolução constante do projeto.
 
