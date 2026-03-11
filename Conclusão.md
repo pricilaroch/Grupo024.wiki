@@ -2,7 +2,7 @@
 
 A execução deste projeto, no âmbito da disciplina de Processo de Desenvolvimento de Software (PDS), foi uma experiência transformadora que permitiu a transição do campo teórico para a prática real da Engenharia de Software. Ao final deste ciclo, consolidamos lições valiosas e identificamos pontos de crescimento fundamentais para nossa formação em Sistemas de Informação.
 
-****Lições Aprendidas:**** 
+## **Lições Aprendidas:**
 
 * Práticas de Engenharia de Software e a Mentalidade Ágil além da Teoria: A imersão nas metodologias ágeis nos mostrou que o Scrum não é apenas um conjunto de reuniões, mas uma cultura de adaptação. Vivenciar os ciclos de entrega nos deu uma visão clara de como o software evolui de forma incremental.
 
@@ -18,6 +18,6 @@ A execução deste projeto, no âmbito da disciplina de Processo de Desenvolvime
 
 * A Complexidade da Experiência do Usuário (UX): Percebemos que desenvolver interfaces "simples e intuitivas" é, paradoxalmente, uma das tarefas mais complexas. Projetar telas que realmente facilitem a vida do microempreendedor exigiu um olhar crítico sobre usabilidade que foi além da codificação básica.
 
-****Considerações Finais:****
+## **Considerações Finais:**
 
 Este projeto não apenas entregou uma ferramenta funcional para pequenos produtores, mas também forjou em nossa equipe uma maturidade técnica essencial. As dificuldades enfrentadas com o escopo e a organização técnica foram fundamentais para entendermos que a Engenharia de Software é tanto sobre pessoas e processos quanto sobre código. Saímos deste projeto com a certeza de que a colaboração estreita e o planejamento rigoroso são os únicos caminhos para o desenvolvimento de soluções tecnológicas que realmente impactam positivamente a realidade dos usuários.
