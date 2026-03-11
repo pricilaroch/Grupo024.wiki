@@ -1,43 +1,34 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 
-ID Jira | Descrição da História | Prioridade | Requisito Funcional (RF) | Requisito Não Funcional (RNF) | Status
+ID Jira | Descrição da História| Prioridade | Requisito Funcional (RF) | Requisito Não Funcional (RNF) | Status
 -- | -- | -- | -- | -- | --
-G24-01 | Login e Registro de Produtores | Essencial | RF01: Autenticação de usuários | RNF02/05: Segurança de Hash e Controle de Acesso | ✅
-G24-02 | Gestão de Catálogo de Produtos | Essencial | RF02: CRUD de produtos | RNF01: Interface Responsiva | ✅
-G24-03 | Interface do Catálogo Digital | Essencial | RF03: Visualização de Catálogo | RNF01: Usabilidade Mobile-First | ✅
-G24-04 | Registro e Fluxo de Encomendas | Essencial | RF04: Gestão de Pedidos | RNF03: Performance (Fastify) | ✅
-G24-05 | Controle de Vendas e Despesas | Importante | RF06: Registro de finanças | RNF04: Portabilidade (SQLite) | ✅
-G24-06 | Dashboard de Resultados | Importante | RF05/07: Cálculo de lucro e Gráficos | RNF03: Processamento em tempo real | ✅
-G24-07 | Aprovação de Novos Usuários | Importante | RF01: Gestão de acesso Admin | RNF05: Segurança de permissões | ✅
-G24-08 | Implementação de Testes | Importante | N/A (Técnico) | RNF03: Confiabilidade do Código | ✅
-G24-09 | Migrações e Banco de Dados | Essencial | N/A (Infra) | RNF04: Persistência de Dados | ✅
 
----
+G24-06 | Itens e Preços: Padronização de valores para evitar erros manuais. | Alta | RF02: Gestão de Produtos | RNF04: Persistência SQLite | ✅
 
-## Detalhamento por História (Subtarefas Técnicas)
+G24-07 | Registro de Pedidos: Vínculo entre cliente, produto e data. | Alta | RF04: Gestão de Encomendas | RNF03: Performance Fastify | ✅
 
-### G24-01: Autenticação
+G24-08 | Status de Produção: Acompanhamento do ciclo de vida do pedido. | Alta | RF04: Fluxo de Produção | RNF03: Resposta da API | ✅
 
-**Subtarefas:**
+G24-09 | Fluxo de Caixa: Registro de movimentações e lucro real. | Alta | RF06: Controle Financeiro | RNF04: Confiabilidade | ✅
 
-* Criação do `AuthService` e `AuthController`.
-* Implementação de `bcrypt` para hash de senhas.
-* Desenvolvimento das telas `login.html` e `register.html`.
+G24-10 | Cadastro de Clientes: Registro de base de contatos. | Alta | RF04: CRM de Clientes | RNF04: Integridade SQL | ✅
 
-### G24-04: Gestão de Pedidos
+G24-11 | Dashboard de Encomendas: Previsões e visão geral do negócio. | Média | RF07: Analytics | RNF01: Interface Web | ✅
 
-**Subtarefas:**
+G24-12 | Entregas e WhatsApp: Dashboard mobile com acesso ao cliente. | Alta | RF07: Gestão de Entregas | RNF01: Mobile-First/UX | ✅
 
-* Modelagem da tabela `orders` e `order_items` no banco.
-* Desenvolvimento do `OrderService` para cálculo de totais.
-* Criação da tela de gerenciamento de pedidos (`orders.html`).
+G24-13 | Relatório de Vendas: Acesso a histórico detalhado de vendas. | Média | RF05: Relatórios | RNF03: Processamento Server | 🚧
 
-### G24-06: Analytics
+G24-16 | Cadastro na Plataforma: Registro de novos usuários. | Alta | RF01: Autenticação | RNF02: Segurança (Hash) | ✅
 
-**Subtarefas:**
+G24-23 | Aprovação de Produtores: Gestão administrativa de novos perfis. | Alta | RF01: Gestão Admin | RNF05: Segurança/Privacidade | ✅
 
-* Cálculo de balanço financeiro no `AnalyticsService`.
-* Integração com o frontend via `dashboard.js`.
-* Exibição de cards com indicadores de lucro e faturamento.
+G24-25 | Login e Verificação: Acesso seguro e checagem de status. | Alta | RF01: Autenticação | RNF05: Controle de Acesso | ✅
 
----
+G24-56 | Vitrine Digital: Catálogo público para visualização de clientes. | Média | RF03: Catálogo Público | RNF01: Responsividade | ✅
 
+</body></html><!--EndFragment-->
+</body>
+</html>
