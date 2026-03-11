@@ -32,7 +32,7 @@ G24-09 | Migrações e Banco de Dados | Essencial | N/A (Infra) | RNF04: Persist
 </body>
 </html>
 
-**Detalhamento por "Story" (Subtarefas Técnicas)**
+**Detalhamento por História (Subtarefas Técnicas)**
 
 **G24-01: Autenticação**
 Subtarefas:
