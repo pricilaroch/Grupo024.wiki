@@ -6,7 +6,7 @@ planejado inicialmente foi totalmente executado.
 DICA: Obtenha figuras do projeto no Jira (export, print screen, ...) para enriquecer 
 esta seção.
 
-**### Metodologia utilizada no desenvolvimento**
+### **Metodologia utilizada no desenvolvimento**
 
 O desenvolvimento do sistema foi organizado utilizando metodologia ágil com Scrum, dividindo o trabalho em Sprints. Dessa forma, as funcionalidades foram desenvolvidas de forma incremental ao longo do projeto.
 
@@ -43,15 +43,15 @@ Em alguns momentos, tarefas planejadas para uma Sprint não foram concluídas de
 
 Esses ajustes ocorreram principalmente devido à necessidade de correções, testes ou mudanças no desenvolvimento das funcionalidades.
 
-**### Backlog Inicial e Backlog Final**
+### **Backlog Inicial e Backlog Final**
 
-## Backlog inicial
+## **Backlog inicial**
 
 No início do projeto foi definido um Product Backlog inicial, contendo as histórias de usuário e funcionalidades previstas para o sistema, como organização de pedidos, controle da produção e acompanhamento do resultado financeiro.
 
 Essas histórias serviram de base para o planejamento das Sprints.
 
-**## **Backlog final
+**## Backlog final**
 
 Ao final do projeto, a maior parte das funcionalidades planejadas foi implementada. Algumas histórias foram ajustadas ou reorganizadas durante o desenvolvimento para se adaptar ao tempo disponível e às prioridades da equipe.
 
