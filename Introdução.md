@@ -1,4 +1,4 @@
-## **1. Descrição do Sistema**
+## **Descrição do Sistema**
 
 O sistema proposto é uma plataforma web responsiva, desenvolvida para auxiliar pequenos produtores na organização de suas atividades diárias. A ferramenta tem como objetivo principal facilitar o gerenciamento de pedidos, produção e controle financeiro básico, substituindo métodos tradicionais como o uso de cadernos ou planilhas complexas.
 
@@ -8,7 +8,7 @@ Uma das principais funcionalidades do sistema é fornecer ao produtor informaç�
 
 É importante destacar que o sistema não se caracteriza como um ERP completo, mas sim como uma ferramenta direcionada à realidade de pequenos negócios informais ou microempreendedores individuais (MEI), oferecendo recursos essenciais de forma simples e acessível.
 
-## **2. Motivação para o Desenvolvimento do Software**
+## **Motivação para o Desenvolvimento do Software**
 
 A motivação para o desenvolvimento deste software surgiu da observação de que muitos pequenos produtores ainda realizam o controle de seus pedidos, produção e finanças de forma manual, utilizando cadernos ou planilhas que podem ser difíceis de organizar e acompanhar ao longo do tempo.
 
