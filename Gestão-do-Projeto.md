@@ -51,7 +51,7 @@ No início do projeto foi definido um Product Backlog inicial, contendo as hist�
 
 Essas histórias serviram de base para o planejamento das Sprints.
 
-**## Backlog final**
+## **Backlog final**
 
 Ao final do projeto, a maior parte das funcionalidades planejadas foi implementada. Algumas histórias foram ajustadas ou reorganizadas durante o desenvolvimento para se adaptar ao tempo disponível e às prioridades da equipe.
 
