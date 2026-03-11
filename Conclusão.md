@@ -1,4 +1,4 @@
-****Conclusão e Reflexões Finais:****
+## **Conclusão e Reflexões Finais:**
 
 A execução deste projeto, no âmbito da disciplina de Processo de Desenvolvimento de Software (PDS), foi uma experiência transformadora que permitiu a transição do campo teórico para a prática real da Engenharia de Software. Ao final deste ciclo, consolidamos lições valiosas e identificamos pontos de crescimento fundamentais para nossa formação em Sistemas de Informação.
 
