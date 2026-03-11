@@ -45,13 +45,13 @@ Esses ajustes ocorreram principalmente devido à necessidade de correções, tes
 
 ### **Backlog Inicial e Backlog Final**
 
-## **Backlog inicial**
+# **Backlog inicial**
 
 No início do projeto foi definido um Product Backlog inicial, contendo as histórias de usuário e funcionalidades previstas para o sistema, como organização de pedidos, controle da produção e acompanhamento do resultado financeiro.
 
 Essas histórias serviram de base para o planejamento das Sprints.
 
-## **Backlog final**
+# **Backlog final**
 
 Ao final do projeto, a maior parte das funcionalidades planejadas foi implementada. Algumas histórias foram ajustadas ou reorganizadas durante o desenvolvimento para se adaptar ao tempo disponível e às prioridades da equipe.
 
