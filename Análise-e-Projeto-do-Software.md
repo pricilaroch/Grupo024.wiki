@@ -87,122 +87,144 @@ Adicionalmente, o **módulo de Catálogo Público** (`CatalogController`, `Catal
 O Diagrama de Pacotes a seguir ilustra a organização física e lógica dos artefatos do diretório `src/`, evidenciando como as camadas se aninham e respeitam a **regra de dependência unidirecional**: cada camada depende apenas da(s) camada(s) imediatamente inferior(es), nunca da(s) superior(es). As setas representam a direção do acoplamento.
 
 ```mermaid
-graph TD
-    subgraph "src/"
-        subgraph "routes/"
-            R1[orderRoutes]
-            R2[saleRoutes]
-            R3[productRoutes]
-            R4[clientRoutes]
-            R5[authRoutes]
-            R6[catalogRoutes]
-            R7[expenseRoutes]
-            R8[analyticsRoutes]
-            R9[userRoutes]
-            R10[adminRoutes]
-        end
+graph LR
 
-        subgraph "controllers/"
-            C1[OrderController]
-            C2[SaleController]
-            C3[ProductController]
-            C4[ClientController]
-            C5[AuthController]
-            C6[CatalogController]
-            C7[ExpenseController]
-            C8[AnalyticsController]
-            C9[UserController]
-            C10[AdminController]
-        end
+subgraph SRC["src"]
 
-        subgraph "services/"
-            S1[OrderService]
-            S2[SaleService]
-            S3[ProductService]
-            S4[ClientService]
-            S5[UserService]
-            S6[CatalogService]
-            S7[ExpenseService]
-            S8[AnalyticsService]
-        end
-
-        subgraph "repositories/"
-            RE1[OrderRepository]
-            RE2[SaleRepository]
-            RE3[ProductRepository]
-            RE4[ClientRepository]
-            RE5[UserRepository]
-            RE6[ExpenseRepository]
-        end
-
-        subgraph "models/ (Entidades + Interfaces de Contrato)"
-            M1["Order · OrderItem"]
-            M2[Sale]
-            M3["Product · CatalogProduct"]
-            M4[Client]
-            M5["User · PublicUser"]
-            M6["Expense · ExpenseSummary"]
-            M7["Analytics · MovementEntry · BalanceSummary · GoalSummary"]
-        end
-
-        subgraph "schemas/ (Validação Zod)"
-            Z1[order.schema]
-            Z2[sale.schema]
-            Z3[product.schema]
-            Z4[client.schema]
-            Z5[user.schema]
-            Z6[expense.schema]
-            Z7[catalog.schema]
-        end
+    subgraph ROUTES["routes"]
+        R1[orderRoutes]
+        R2[saleRoutes]
+        R3[productRoutes]
+        R4[clientRoutes]
+        R5[authRoutes]
+        R6[catalogRoutes]
+        R7[expenseRoutes]
+        R8[analyticsRoutes]
+        R9[userRoutes]
+        R10[adminRoutes]
     end
 
-    DB[("SQLite")]
+    subgraph CONTROLLERS["controllers"]
+        C1[OrderController]
+        C2[SaleController]
+        C3[ProductController]
+        C4[ClientController]
+        C5[AuthController]
+        C6[CatalogController]
+        C7[ExpenseController]
+        C8[AnalyticsController]
+        C9[UserController]
+        C10[AdminController]
+    end
 
-    R1 --> C1
-    R2 --> C2
-    R3 --> C3
-    R4 --> C4
-    R5 --> C5
-    R6 --> C6
-    R7 --> C7
-    R8 --> C8
-    R9 --> C9
-    R10 --> C10
+    subgraph SERVICES["services"]
+        S1[OrderService]
+        S2[SaleService]
+        S3[ProductService]
+        S4[ClientService]
+        S5[UserService]
+        S6[CatalogService]
+        S7[ExpenseService]
+        S8[AnalyticsService]
+    end
 
-    C1 --> S1
-    C2 --> S2
-    C3 --> S3
-    C4 --> S4
-    C5 --> S5
-    C6 --> S6
-    C7 --> S7
-    C8 --> S8
-    C9 --> S5
-    C10 --> S5
+    subgraph REPOSITORIES["repositories"]
+        RE1[OrderRepository]
+        RE2[SaleRepository]
+        RE3[ProductRepository]
+        RE4[ClientRepository]
+        RE5[UserRepository]
+        RE6[ExpenseRepository]
+    end
 
-    S1 --> RE1
-    S1 --> RE3
-    S1 --> RE4
-    S2 --> RE2
-    S2 --> RE1
-    S2 --> RE4
-    S3 --> RE3
-    S4 --> RE4
-    S5 --> RE5
-    S6 --> RE5
-    S6 --> RE3
-    S7 --> RE6
-    S8 --> RE2
-    S8 --> RE6
+    subgraph MODELS["models - entidades"]
+        M1["Order / OrderItem"]
+        M2[Sale]
+        M3["Product / CatalogProduct"]
+        M4[Client]
+        M5["User / PublicUser"]
+        M6["Expense / ExpenseSummary"]
+        M7["Analytics / Movement / Balance / Goal"]
+    end
 
-    RE1 --> DB
-    RE2 --> DB
-    RE3 --> DB
-    RE4 --> DB
-    RE5 --> DB
-    RE6 --> DB
+    subgraph SCHEMAS["schemas - validação Zod"]
+        Z1[order.schema]
+        Z2[sale.schema]
+        Z3[product.schema]
+        Z4[client.schema]
+        Z5[user.schema]
+        Z6[expense.schema]
+        Z7[catalog.schema]
+    end
 
-    style DB fill:#f3e5f5,stroke:#6a1b9a,color:#000000
+end
+
+DB[(SQLite)]
+
+%% ROUTES -> CONTROLLERS
+R1 --> C1
+R2 --> C2
+R3 --> C3
+R4 --> C4
+R5 --> C5
+R6 --> C6
+R7 --> C7
+R8 --> C8
+R9 --> C9
+R10 --> C10
+
+%% CONTROLLERS -> SERVICES
+C1 --> S1
+C2 --> S2
+C3 --> S3
+C4 --> S4
+C5 --> S5
+C6 --> S6
+C7 --> S7
+C8 --> S8
+C9 --> S5
+C10 --> S5
+
+%% SERVICES -> REPOSITORIES
+S1 --> RE1
+S1 --> RE3
+S1 --> RE4
+S2 --> RE2
+S2 --> RE1
+S2 --> RE4
+S3 --> RE3
+S4 --> RE4
+S5 --> RE5
+S6 --> RE5
+S6 --> RE3
+S7 --> RE6
+S8 --> RE2
+S8 --> RE6
+
+%% DATABASE
+RE1 --> DB
+RE2 --> DB
+RE3 --> DB
+RE4 --> DB
+RE5 --> DB
+RE6 --> DB
+
+%% CORES
+classDef routes fill:#e3f2fd,stroke:#1e88e5,color:#000
+classDef controllers fill:#fff3e0,stroke:#ef6c00,color:#000
+classDef services fill:#e8f5e9,stroke:#2e7d32,color:#000
+classDef repos fill:#fce4ec,stroke:#c62828,color:#000
+classDef models fill:#fffde7,stroke:#f9a825,color:#000
+classDef schemas fill:#ede7f6,stroke:#5e35b1,color:#000
+classDef database fill:#f3e5f5,stroke:#6a1b9a,color:#000
+
+class R1,R2,R3,R4,R5,R6,R7,R8,R9,R10 routes
+class C1,C2,C3,C4,C5,C6,C7,C8,C9,C10 controllers
+class S1,S2,S3,S4,S5,S6,S7,S8 services
+class RE1,RE2,RE3,RE4,RE5,RE6 repos
+class M1,M2,M3,M4,M5,M6,M7 models
+class Z1,Z2,Z3,Z4,Z5,Z6,Z7 schemas
+class DB database
 ```
 
 Nota-se que nenhum Repository referencia um Service e nenhum Controller contém SQL. Além disso, três Controllers distintos (`AuthController`, `UserController`, `AdminController`) compartilham o mesmo Service (`UserService`), demonstrando reuso da lógica de negócio sem duplicação de código.
@@ -291,9 +313,16 @@ graph LR
     PR --> DB
     ER --> DB
 
-    style CAT fill:#c8e6c9,stroke:#388e3c,color:#000000
-    style CATS fill:#c8e6c9,stroke:#388e3c,color:#000000
-    style DB fill:#f3e5f5,stroke:#6a1b9a,color:#000000
+%% estilos
+classDef controller fill:#81d4fa,stroke:#01579b,color:#000
+classDef service fill:#a5d6a7,stroke:#1b5e20,color:#000
+classDef repository fill:#ce93d8,stroke:#4a148c,color:#000
+classDef database fill:#ffe082,stroke:#e65100,color:#000
+
+class AUTH,USR,ADM,ORD,SAL,CLI_C,PRD,EXP,ANA,CAT controller
+class US,OS,SS,CS,PS,ES,AS,CATS service
+class UR,OR_R,SR,CR,PR,ER repository
+class DB database
 ```
 
 A análise do diagrama revela três características arquiteturais notáveis:
@@ -860,40 +889,72 @@ classDiagram
 O diagrama de implantação descreve a topologia física de execução do sistema em ambiente de produção (ou de desenvolvimento local), identificando os nós de hardware/software e os artefatos alocados em cada um:
 
 ```mermaid
-graph TD
-    subgraph "Nó Cliente — Navegador Web"
-        HTML["Arquivos Estáticos<br>(HTML / CSS / JS)"]
-        FETCH["Motor fetch()<br>Requisições REST"]
+graph LR
+
+%% CLIENTE
+subgraph CLIENT["Cliente - Navegador Web"]
+    HTML["Arquivos Estáticos<br>HTML / CSS / JS"]
+    FETCH["fetch API<br>Requisições REST"]
+end
+
+%% BACKEND
+subgraph SERVER["Servidor - Node.js"]
+    
+    subgraph FASTIFY_CORE["Fastify HTTP Server"]
+        FASTIFY["Fastify Core"]
+        STATIC["@fastify/static"]
+        JWT["@fastify/jwt"]
+        CORS["@fastify/cors"]
     end
 
-    subgraph "Nó Servidor — Node.js"
-        FASTIFY["Fastify<br>(Framework HTTP)"]
-        STATIC["@fastify/static<br>(Servidor de arquivos)"]
-        JWT["@fastify/jwt<br>(Autenticação)"]
-        CORS["@fastify/cors<br>(Cross-Origin)"]
-        APP["Aplicação TypeScript<br>(Controllers + Services + Repositories)"]
+    subgraph APP_LAYER["Aplicação TypeScript"]
+        ROUTES["Routes"]
+        CTRL["Controllers"]
+        SERV["Services"]
+        REPO["Repositories"]
     end
 
-    subgraph "Nó de Persistência"
-        SQLITE[("database.sqlite<br>(SQLite — arquivo local)")]
-        MIG["migrations/<br>(SQL versionado)"]
-    end
+end
 
-    HTML --> FETCH
-    FETCH -->|"HTTP REST<br>JSON + Bearer Token"| FASTIFY
-    FASTIFY --> STATIC
-    FASTIFY --> JWT
-    FASTIFY --> CORS
-    FASTIFY --> APP
-    STATIC -.->|"Serve"| HTML
-    APP -->|"sqlite3 driver"| SQLITE
-    MIG -.->|"Aplica schema"| SQLITE
+%% DATABASE
+subgraph DATA["Persistência"]
+    SQLITE[("SQLite<br>database.sqlite")]
+    MIG["Migrations<br>SQL versionado"]
+end
 
-    style HTML fill:#e3f2fd,stroke:#1565c0,color:#000000
-    style FETCH fill:#e3f2fd,stroke:#1565c0,color:#000000
-    style FASTIFY fill:#fff3e0,stroke:#e65100,color:#000000
-    style APP fill:#e8f5e9,stroke:#2e7d32,color:#000000
-    style SQLITE fill:#f3e5f5,stroke:#6a1b9a,color:#000000
+
+%% FLUXO CLIENTE
+HTML --> FETCH
+FETCH -->|"HTTP REST<br>JSON + Bearer Token"| FASTIFY
+
+%% FASTIFY PIPELINE
+FASTIFY --> STATIC
+FASTIFY --> JWT
+FASTIFY --> CORS
+FASTIFY --> ROUTES
+
+%% APP FLOW
+ROUTES --> CTRL
+CTRL --> SERV
+SERV --> REPO
+
+%% DATABASE
+REPO -->|"sqlite3 driver"| SQLITE
+MIG -.->|"Aplica schema"| SQLITE
+
+%% STATIC FILES
+STATIC -.->|"Serve HTML"| HTML
+
+%% ESTILOS
+classDef client fill:#e3f2fd,stroke:#1565c0,color:#000
+classDef server fill:#fff3e0,stroke:#ef6c00,color:#000
+classDef app fill:#e8f5e9,stroke:#2e7d32,color:#000
+classDef db fill:#f3e5f5,stroke:#6a1b9a,color:#000
+
+class HTML,FETCH client
+class FASTIFY,STATIC,JWT,CORS server
+class ROUTES,CTRL,SERV,REPO app
+class SQLITE,MIG db
 ```
 
 **Descrição dos nós:**
