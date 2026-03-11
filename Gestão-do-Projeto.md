@@ -8,3 +8,54 @@ kick-off, cerimônias, gráficos burndown etc
 planejado inicialmente foi totalmente executado. 
 DICA: Obtenha figuras do projeto no Jira (export, print screen, ...) para enriquecer 
 esta seção.
+
+**### Metodologia utilizada no desenvolvimento**
+
+O desenvolvimento do sistema foi organizado utilizando metodologia ágil com Scrum, dividindo o trabalho em Sprints. Dessa forma, as funcionalidades foram desenvolvidas de forma incremental ao longo do projeto.
+
+No início foi realizada uma reunião de kick-off, na qual foram definidos os objetivos do sistema, as tecnologias utilizadas e a organização das tarefas da equipe.
+
+As funcionalidades foram registradas em um Product Backlog, contendo as histórias de usuário do sistema. A cada Sprint, parte dessas histórias era selecionada para desenvolvimento.
+
+Durante o projeto foram realizadas algumas cerimônias do Scrum, como Sprint Planning, para definição das tarefas da Sprint, e Sprint Review, para acompanhar o que foi desenvolvido.
+
+O acompanhamento das tarefas foi feito através do Jira, onde foram organizadas as histórias, Sprints e o progresso do projeto.
+
+**### Papéis dos Integrantes do Grupo**
+
+Os integrantes do grupo dividiram as responsabilidades durante o desenvolvimento do sistema.
+
+Um dos integrantes assumiu o papel de Product Owner (PO), sendo responsável por organizar e priorizar o Product Backlog, além de acompanhar se as funcionalidades desenvolvidas estavam de acordo com os objetivos do projeto.
+
+Os demais integrantes atuaram como desenvolvedores, trabalhando na implementação das funcionalidades do sistema, desenvolvimento da interface, integração com o banco de dados e organização das tarefas no Jira.
+
+**### Números do Projeto**
+
+O projeto foi desenvolvido em 4 Sprints com 19 histórias concluídas, 2 histórias não concluídas e uma sendo para excluir.
+Iniciando com a reunião de kick-off para definição do escopo e organização da equipe.
+
+Durante o desenvolvimento foram realizadas as principais cerimônias do Scrum, como Sprint Planning e Sprint Review.
+
+O acompanhamento das atividades foi feito no Jira, onde também é possível visualizar o andamento do projeto por meio de gráficos de burndown.
+
+(Nesta seção serão inseridos os relatórios, gráficos e informações das Sprints extraídos do Jira.)
+
+**### Transbordo de Tarefas**
+
+Em alguns momentos, tarefas planejadas para uma Sprint não foram concluídas dentro do prazo e precisaram ser movidas para a Sprint seguinte. Esse processo é conhecido como transbordo de tarefas.
+
+Esses ajustes ocorreram principalmente devido à necessidade de correções, testes ou mudanças no desenvolvimento das funcionalidades.
+
+**### Backlog Inicial e Backlog Final**
+
+## **Backlog inicial**
+
+No início do projeto foi definido um Product Backlog inicial, contendo as histórias de usuário e funcionalidades previstas para o sistema, como organização de pedidos, controle da produção e acompanhamento do resultado financeiro.
+
+Essas histórias serviram de base para o planejamento das Sprints.
+
+**## **Backlog final
+
+Ao final do projeto, a maior parte das funcionalidades planejadas foi implementada. Algumas histórias foram ajustadas ou reorganizadas durante o desenvolvimento para se adaptar ao tempo disponível e às prioridades da equipe.
+
+Nas seções seguintes serão apresentados os backlogs, histórias de usuário e relatórios do Jira utilizados no acompanhamento do projeto.
