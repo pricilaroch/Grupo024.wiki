@@ -30,7 +30,7 @@ Os demais integrantes atuaram como desenvolvedores, trabalhando na implementaç�
 ## **Números do Projeto**
 
 O projeto foi desenvolvido em 4 Sprints com 19 histórias concluídas, 2 histórias não concluídas e uma sendo para excluir.
-Iniciando com a reunião de kick-off para definição do escopo e organização da equipe.
+Iniciando com a reunião de kick-off (inserir data aqui) para definição do escopo e organização da equipe.
 
 Durante o desenvolvimento foram realizadas as principais cerimônias do Scrum, como Sprint Planning e Sprint Review.
 
