@@ -1,12 +1,8 @@
 ## **Descrição do Sistema**
 
-O sistema proposto é uma plataforma web responsiva, desenvolvida para auxiliar pequenos produtores na organização de suas atividades diárias. A ferramenta tem como objetivo principal facilitar o gerenciamento de pedidos, produção e controle financeiro básico, substituindo métodos tradicionais como o uso de cadernos ou planilhas complexas.
+Esta plataforma é uma solução web responsiva projetada especificamente para transformar a gestão de pequenos produtores e microempreendedores individuais (MEI). O sistema atua como um facilitador da transição do controle manual (cadernos e planilhas) para uma gestão digital simplificada, focada em três pilares: Operação, Visibilidade Financeira e Vendas.
 
-O software foi projetado para ser simples, prático e intuitivo, permitindo que o produtor registre seus pedidos, acompanhe sua produção e visualize informações financeiras de maneira clara e rápida. Dessa forma, o usuário consegue ter uma visão mais organizada do seu trabalho e tomar decisões com base em dados.
-
-Uma das principais funcionalidades do sistema é fornecer ao produtor informações automáticas sobre o resultado financeiro diário, permitindo que ele acompanhe se sua produção está gerando lucro. Além disso, o sistema contribui para um melhor planejamento da produção, ajudando o usuário a manter seus pedidos organizados.
-
-É importante destacar que o sistema não se caracteriza como um ERP completo, mas sim como uma ferramenta direcionada à realidade de pequenos negócios informais ou microempreendedores individuais (MEI), oferecendo recursos essenciais de forma simples e acessível.
+Diferente de sistemas ERP complexos, esta ferramenta prioriza a usabilidade, permitindo que o usuário registre pedidos e acompanhe a saúde do negócio em poucos cliques.
 
 ## **Motivação para o Desenvolvimento do Software**
 
