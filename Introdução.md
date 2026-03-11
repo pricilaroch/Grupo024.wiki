@@ -6,10 +6,16 @@ Diferente de sistemas ERP complexos, esta ferramenta prioriza a usabilidade, per
 
 ## **Motivação para o Desenvolvimento do Software**
 
-A motivação para o desenvolvimento deste software surgiu da observação de que muitos pequenos produtores ainda realizam o controle de seus pedidos, produção e finanças de forma manual, utilizando cadernos ou planilhas que podem ser difíceis de organizar e acompanhar ao longo do tempo.
+A motivação para este projeto nasceu da observação direta da realidade de pequenos produtores e microempreendedores que, em sua maioria, ainda dependem de controles manuais — como cadernos ou planilhas isoladas — para gerir pedidos, produção e finanças.
 
-Esses métodos muitas vezes dificultam a visualização clara dos resultados do negócio, especialmente quando o produtor precisa saber rapidamente se o trabalho realizado está gerando lucro ou prejuízo.
+Embora tradicionais, esses métodos geram uma lacuna na gestão: a dificuldade de consolidar dados para uma visualização clara dos resultados. Sem ferramentas apropriadas, o produtor muitas vezes não consegue identificar com rapidez se o trabalho realizado está gerando lucro real ou se há gargalos operacionais.
 
-Diante dessa realidade, surgiu a ideia de desenvolver uma ferramenta digital simples, acessível e voltada para a realidade desses pequenos produtores, permitindo que eles tenham maior controle sobre suas atividades sem a necessidade de sistemas complexos.
+Diante dessa necessidade de modernização, o software foi concebido como uma ponte para a transformação digital desses negócios. O foco central não é apenas o registro, mas o controle visual e a gestão inteligente, baseada em três pilares fundamentais:
 
-Assim, o sistema busca facilitar a organização das informações, apoiar a tomada de decisões e contribuir para uma melhor gestão do pequeno negócio, ajudando o produtor a compreender de forma clara o resultado do seu trabalho diário.
+Visibilidade Operacional: Substituir a fragmentação de informações por um fluxo de trabalho organizado, facilitando o gerenciamento de pedidos e o acompanhamento da produção em tempo real.
+
+Monitoramento de Desempenho: Através de um painel de indicadores (Analytics), permitir que o usuário monitore a evolução das vendas ao longo dos meses, identificando padrões e sazonalidades.
+
+Saúde Financeira Simplificada: Automatizar o cálculo de lucros e despesas, oferecendo um cardápio digital dinâmico e ferramentas de apoio à tomada de decisão sem a complexidade de um ERP tradicional.
+
+Dessa forma, o sistema busca profissionalizar a gestão do microempreendedor informal, transformando dados do dia a dia em informações estratégicas que impulsionam o crescimento sustentável do pequeno negócio.
