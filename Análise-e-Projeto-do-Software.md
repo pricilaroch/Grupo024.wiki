@@ -45,12 +45,12 @@ graph TD
     D -->|Consulta / Persiste| E
     E -->|SQL parametrizado| F
 
-    style A fill:#e3f2fd,stroke:#1565c0
-    style B fill:#fff3e0,stroke:#e65100
-    style C fill:#fff3e0,stroke:#e65100
-    style D fill:#e8f5e9,stroke:#2e7d32
-    style E fill:#fce4ec,stroke:#c62828
-    style F fill:#f3e5f5,stroke:#6a1b9a
+    style A fill:#e3f2fd,stroke:#1565c0,color:#000000
+    style B fill:#fff3e0,stroke:#e65100,color:#000000
+    style C fill:#fff3e0,stroke:#e65100,color:#000000
+    style D fill:#e8f5e9,stroke:#2e7d32,color:#000000
+    style E fill:#fce4ec,stroke:#c62828,color:#000000
+    style F fill:#f3e5f5,stroke:#6a1b9a,color:#000000
 ```
 
 **Fluxo típico de uma requisição:**
@@ -202,7 +202,7 @@ graph TD
     RE5 --> DB
     RE6 --> DB
 
-    style DB fill:#f3e5f5,stroke:#6a1b9a
+    style DB fill:#f3e5f5,stroke:#6a1b9a,color:#000000
 ```
 
 Nota-se que nenhum Repository referencia um Service e nenhum Controller contém SQL. Além disso, três Controllers distintos (`AuthController`, `UserController`, `AdminController`) compartilham o mesmo Service (`UserService`), demonstrando reuso da lógica de negócio sem duplicação de código.
@@ -291,9 +291,9 @@ graph LR
     PR --> DB
     ER --> DB
 
-    style CAT fill:#c8e6c9,stroke:#388e3c
-    style CATS fill:#c8e6c9,stroke:#388e3c
-    style DB fill:#f3e5f5,stroke:#6a1b9a
+    style CAT fill:#c8e6c9,stroke:#388e3c,color:#000000
+    style CATS fill:#c8e6c9,stroke:#388e3c,color:#000000
+    style DB fill:#f3e5f5,stroke:#6a1b9a,color:#000000
 ```
 
 A análise do diagrama revela três características arquiteturais notáveis:
@@ -897,11 +897,11 @@ graph TD
     APP -->|"sqlite3 driver"| SQLITE
     MIG -.->|"Aplica schema"| SQLITE
 
-    style HTML fill:#e3f2fd,stroke:#1565c0
-    style FETCH fill:#e3f2fd,stroke:#1565c0
-    style FASTIFY fill:#fff3e0,stroke:#e65100
-    style APP fill:#e8f5e9,stroke:#2e7d32
-    style SQLITE fill:#f3e5f5,stroke:#6a1b9a
+    style HTML fill:#e3f2fd,stroke:#1565c0,color:#000000
+    style FETCH fill:#e3f2fd,stroke:#1565c0,color:#000000
+    style FASTIFY fill:#fff3e0,stroke:#e65100,color:#000000
+    style APP fill:#e8f5e9,stroke:#2e7d32,color:#000000
+    style SQLITE fill:#f3e5f5,stroke:#6a1b9a,color:#000000
 ```
 
 **Descrição dos nós:**
