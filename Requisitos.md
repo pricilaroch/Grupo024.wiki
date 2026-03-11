@@ -3,47 +3,31 @@
 ● Para cada história, informe se ela foi entregue 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h3 data-path-to-node="5" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">1. Requisitos Funcionais (RF)</h3><p data-path-to-node="6" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></p> 
-
-ID Jira | Descrição | Prioridade
--- | -- | --
-
-RF01 | O sistema deve permitir o registo e login de produtores com validação de credenciais. | Essencial| Entregue
-
-RF02 | O sistema deve permitir o registo de produtos (nome, preço, categoria e imagem). | Essencial| Entregue
-
-RF03 | O sistema deve disponibilizar um catálogo digital público para visualização dos produtos. | Essencial| Entregue
-
-RF04 | O sistema deve permitir o registo e gestão de encomendas associadas a clientes. | Essencial| Entregue
-
-RF05 | O sistema deve calcular automaticamente o lucro diário e mensal com base em vendas e despesas. | Importante| Entregue
-
-RF06 | O sistema deve permitir o registo de despesas fixas e variáveis da produção. | Importante| Entregue
-
-RF07 | O sistema deve apresentar um Dashboard com gráficos de desempenho de vendas. | Desejável| Entregue
-
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h3 data-path-to-node="9" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Requisitos Não Funcionais (RNF)</h3><p data-path-to-node="10" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"></p>
-
-ID Jira | Descrição | Categoria
--- | -- | --
-
-RNF01 | O sistema deve ser responsivo, adaptando-se a dispositivos móveis (Mobile-First). | Usabilidade| Entregue
-
-RNF02 | As senhas dos utilizadores devem ser armazenadas de forma segura (Hash). | Segurança| Entregue
-
-RNF03 | O backend deve ser desenvolvido em Node.js com TypeScript e Fastify para alta performance. | Desempenho| Entregue
-
-RNF04 | O banco de dados deve ser SQLite para garantir portabilidade e facilidade de deploy. | Portabilidade| Entregue
-
-RNF05 | O sistema deve garantir que apenas utilizadores autenticados acedam ao Dashboard financeiro.| Entregue
 
 
-</body></html><!--EndFragment-->
+ID Jira | Descrição da História | Prioridade | Requisito Funcional (RF) | Requisito Não Funcional (RNF) | Status
+-- | -- | -- | -- | -- | --
+
+
+
+G24-01 | Login e Registro de Produtores | Essencial | RF01: Autenticação de usuários | RNF02/05: Segurança de Hash e Controle de Acesso | ✅
+
+G24-02 | Gestão de Catálogo de Produtos | Essencial | RF02: CRUD de produtos | RNF01: Interface Responsiva | ✅
+
+G24-03 | Interface do Catálogo Digital | Essencial | RF03: Visualização de Catálogo | RNF01: Usabilidade Mobile-First | ✅
+
+G24-04 | Registro e Fluxo de Encomendas | Essencial | RF04: Gestão de Pedidos | RNF03: Performance (Fastify) | ✅
+
+G24-05 | Controle de Vendas e Despesas | Importante | RF06: Registro de finanças | RNF04: Portabilidade (SQLite) | ✅
+
+G24-06 | Dashboard de Resultados | Importante | RF05/07: Cálculo de lucro e Gráficos | RNF03: Processamento em tempo real | ✅
+
+G24-07 | Aprovação de Novos Usuários | Importante | RF01: Gestão de acesso Admin | RNF05: Segurança de permissões | ✅
+
+G24-08 | Implementação de Testes | Importante | N/A (Técnico) | RNF03: Confiabilidade do Código | ✅
+
+G24-09 | Migrações e Banco de Dados | Essencial | N/A (Infra) | RNF04: Persistência de Dados | ✅
+
+<!--EndFragment-->
 </body>
 </html>
