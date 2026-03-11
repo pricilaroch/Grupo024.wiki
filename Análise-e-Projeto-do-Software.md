@@ -1,9 +1,5 @@
 # Análise e Projeto do Software
 
-**Grupo 024 — Sistema de Gestão de Encomendas**
-Disciplina: Prática em Desenvolvimento de Software (PDS) — UFU
-
----
 
 ## 1. Projeto Arquitetural
 
