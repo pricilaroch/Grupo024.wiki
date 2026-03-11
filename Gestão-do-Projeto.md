@@ -7,7 +7,7 @@ planejado inicialmente foi totalmente executado.
 DICA: Obtenha figuras do projeto no Jira (export, print screen, ...) para enriquecer 
 esta seção.
 
-## **Metodologia utilizada no desenvolvimento**
+## **1.Metodologia utilizada no desenvolvimento**
 
 O desenvolvimento do sistema foi organizado utilizando metodologia ágil com Scrum, dividindo o trabalho em Sprints. Dessa forma, as funcionalidades foram desenvolvidas de forma incremental ao longo do projeto.
 
@@ -19,7 +19,7 @@ Durante o projeto foram realizadas algumas cerimônias do Scrum, como Sprint Pla
 
 O acompanhamento das tarefas foi feito através do Jira, onde foram organizadas as histórias, Sprints e o progresso do projeto.
 
-## **Papéis dos Integrantes do Grupo**
+## **2.Papéis dos Integrantes do Grupo**
 
 Os integrantes do grupo dividiram as responsabilidades durante o desenvolvimento do sistema.
 
@@ -27,7 +27,7 @@ Um dos integrantes assumiu o papel de Product Owner (PO), sendo responsável por
 
 Os demais integrantes atuaram como desenvolvedores, trabalhando na implementação das funcionalidades do sistema, desenvolvimento da interface, integração com o banco de dados e organização das tarefas no Jira.
 
-## **Números do Projeto**
+## **3.Números do Projeto**
 
 O projeto foi desenvolvido em 4 Sprints com 19 histórias concluídas, 2 histórias não concluídas e uma sendo para excluir.
 Iniciando com a reunião de kick-off (inserir data aqui) para definição do escopo e organização da equipe.
@@ -38,21 +38,21 @@ O acompanhamento das atividades foi feito no Jira, onde também é possível vis
 
 (Nesta seção serão inseridos os relatórios, gráficos e informações das Sprints extraídos do Jira.)
 
-## **Transbordo de Tarefas**
+## **4.Transbordo de Tarefas**
 
 Em alguns momentos, tarefas planejadas para uma Sprint não foram concluídas dentro do prazo e precisaram ser movidas para a Sprint seguinte. Esse processo é conhecido como transbordo de tarefas.
 
 Esses ajustes ocorreram principalmente devido à necessidade de correções, testes ou mudanças no desenvolvimento das funcionalidades.
 
-## **Backlog Inicial e Backlog Final**
+## **5.Backlog Inicial e Backlog Final**
 
-### **Backlog inicial**
+### **5.1Backlog inicial**
 
 No início do projeto foi definido um Product Backlog inicial, contendo as histórias de usuário e funcionalidades previstas para o sistema, como organização de pedidos, controle da produção e acompanhamento do resultado financeiro.
 
 Essas histórias serviram de base para o planejamento das Sprints.
 
-### **Backlog final**
+### **5.2Backlog final**
 
 Ao final do projeto, a maior parte das funcionalidades planejadas foi implementada. Algumas histórias foram ajustadas ou reorganizadas durante o desenvolvimento para se adaptar ao tempo disponível e às prioridades da equipe.
 
