@@ -78,6 +78,6 @@ Essas histórias serviram de base para o planejamento das Sprints.
 
 ### **5.2 Backlog final**
 
-Ao final do projeto, a maior parte das funcionalidades planejadas foi implementada. Algumas histórias foram ajustadas ou reorganizadas durante o desenvolvimento para se adaptar ao tempo disponível e às prioridades da equipe.
+Ao final do projeto, a maior parte das funcionalidades planejadas foi implementada. Algumas histórias foram ajustadas ou reorganizadas ao longo das Sprints para se adaptar ao tempo disponível e às prioridades da equipe.
 
 <img width="1882" height="615" alt="image" src="https://github.com/user-attachments/assets/b961729c-ae82-45e6-a046-e8929949b408" />
