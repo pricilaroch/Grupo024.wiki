@@ -1,12 +1,3 @@
-● Apresente os números do projeto (descrição quantitativa): total de sprints, data de 
-kick-off, cerimônias, gráficos burndown etc 
-
-● Apresente o backlog inicial e o backlog final do sistema. Discuta se o que foi 
-planejado inicialmente foi totalmente executado.
- 
-DICA: Obtenha figuras do projeto no Jira (export, print screen, ...) para enriquecer 
-esta seção.
-
 ## **1. Metodologia utilizada no desenvolvimento**
 
 O desenvolvimento do sistema foi organizado utilizando metodologia ágil com Scrum, dividindo o trabalho em Sprints. Dessa forma, as funcionalidades foram desenvolvidas de forma incremental ao longo do projeto.
@@ -89,4 +80,4 @@ Essas histórias serviram de base para o planejamento das Sprints.
 
 Ao final do projeto, a maior parte das funcionalidades planejadas foi implementada. Algumas histórias foram ajustadas ou reorganizadas durante o desenvolvimento para se adaptar ao tempo disponível e às prioridades da equipe.
 
-Nas seções seguintes serão apresentados os backlogs, histórias de usuário e relatórios do Jira utilizados no acompanhamento do projeto.
+<img width="1882" height="615" alt="image" src="https://github.com/user-attachments/assets/b961729c-ae82-45e6-a046-e8929949b408" />
