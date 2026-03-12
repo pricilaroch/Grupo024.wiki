@@ -27,9 +27,13 @@ Um dos integrantes assumiu o papel de Product Owner (PO), sendo responsável por
 
 Os demais integrantes atuaram como desenvolvedores, trabalhando na implementação das funcionalidades do sistema, desenvolvimento da interface, integração com o banco de dados e organização das tarefas no Jira.
 
+Product Owner: Pricila Ferreira Rocha
+Desenvolvedora Front-end: Keila Almeida Santana
+Desenvolvedor Back-and: Samuel Victor Alventino Silva
+
 ## **3. Números do Projeto**
 
-O projeto foi desenvolvido em 4 Sprints com 19 histórias concluídas, 2 histórias não concluídas e uma sendo para excluir.
+O projeto foi desenvolvido em 4 Sprints com 11 histórias concluídas com suas subtasks, 2 histórias não concluídas e uma sendo para excluir.
 Iniciando com a reunião de kick-off (inserir data aqui) para definição do escopo e organização da equipe.
 
 Durante o desenvolvimento foram realizadas as principais cerimônias do Scrum, como Sprint Planning e Sprint Review.
