@@ -67,7 +67,7 @@ O acompanhamento das atividades foi feito no Jira, onde também é possível vis
 
 Em alguns momentos, tarefas planejadas para uma Sprint não foram concluídas dentro do prazo e precisaram ser movidas para a Sprint seguinte. Esse processo é conhecido como transbordo de tarefas.
 
-Esses ajustes ocorreram principalmente devido à necessidade de correções, testes ou mudanças no desenvolvimento das funcionalidades.
+Isso ocorreu principalmente devido à necessidade de ajustes no desenvolvimento, correções ou testes adicionais das funcionalidades.
 
 ## **5. Backlog Inicial e Backlog Final**
 
