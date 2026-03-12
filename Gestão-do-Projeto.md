@@ -40,6 +40,9 @@ Durante o desenvolvimento foram realizadas as principais cerimônias do Scrum, c
 
 O acompanhamento das atividades foi feito no Jira, onde também é possível visualizar o andamento do projeto por meio de gráficos de burndown.
 
+<img width="1551" height="781" alt="image" src="https://github.com/user-attachments/assets/ceec73b8-3356-4483-9d34-4a37bef33589" />
+
+
 (Nesta seção serão inseridos os relatórios, gráficos e informações das Sprints extraídos do Jira.)
 
 ## **4. Transbordo de Tarefas**
