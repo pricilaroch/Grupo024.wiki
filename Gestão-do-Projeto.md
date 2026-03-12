@@ -63,8 +63,13 @@ O acompanhamento das atividades foi feito no Jira, onde também é possível vis
 
 (gráficos e informações das Sprints extraídos do Jira)
 
+## Sprint 4
 
+<img width="1585" height="662" alt="image" src="https://github.com/user-attachments/assets/b62521d3-7bdd-49c8-8989-e56234b645f5" />
 
+<img width="1590" height="455" alt="image" src="https://github.com/user-attachments/assets/af38ed9a-f15f-4eb8-8548-9baeaeb2ef85" />
+
+(gráficos e informações das Sprints extraídos do Jira)
 
 ## **4. Transbordo de Tarefas**
 
