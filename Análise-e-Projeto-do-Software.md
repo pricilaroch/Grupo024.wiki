@@ -1,6 +1,3 @@
-# Análise e Projeto do Software
-
-
 ## 1. Projeto Arquitetural
 
 ### 1.1 Descrição da Arquitetura
