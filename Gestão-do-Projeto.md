@@ -20,12 +20,13 @@ Os demais integrantes atuaram como desenvolvedores, trabalhando na implementaç�
 
 * Product Owner: Pricila Ferreira Rocha
 * Desenvolvedora Front-end: Keila Almeida Santana
-* Desenvolvedor Back-and: Samuel Victor Alventino Silva
+* Desenvolvedor Back-end: Samuel Victor Alventino Silva
 
 ## **3. Números do Projeto**
 
-O projeto foi desenvolvido em 4 Sprints com 11 histórias concluídas com suas subtasks, 2 histórias não concluídas e uma sendo para excluir.
-Iniciando com a reunião de kick-off (21/01/26) para definição do escopo e organização da equipe.
+O projeto foi desenvolvido em 4 Sprints, com 11 histórias concluídas (com suas subtarefas), 2 histórias não concluídas e 1 história removida do backlog.
+
+O projeto iniciou com a reunião de kick-off em 21/01/2026, na qual foram definidos o escopo e a organização da equipe.
 
 Durante o desenvolvimento foram realizadas as principais cerimônias do Scrum, como Sprint Planning e Sprint Review.
 
