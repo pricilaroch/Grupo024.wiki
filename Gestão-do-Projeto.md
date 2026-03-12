@@ -40,10 +40,31 @@ Durante o desenvolvimento foram realizadas as principais cerimônias do Scrum, c
 
 O acompanhamento das atividades foi feito no Jira, onde também é possível visualizar o andamento do projeto por meio de gráficos de burndown.
 
-<img width="1551" height="781" alt="image" src="https://github.com/user-attachments/assets/ceec73b8-3356-4483-9d34-4a37bef33589" />
+## Sprint 1
+<img width="1551" height="781" alt="0" src="https://github.com/user-attachments/assets/bbbb08fb-0eba-4a18-bfc2-f805fbea8134" />
+
+<img width="1584" height="687" alt="0" src="https://github.com/user-attachments/assets/effb4d29-be5a-4751-acc0-9e7807ffc803" />
+
+(gráficos e informações das Sprints extraídos do Jira)
+
+## Sprint 2
+
+<img width="1547" height="775" alt="image" src="https://github.com/user-attachments/assets/c4c3f7b4-87c0-47a6-a3ab-922956530d28" />
+
+<img width="1601" height="647" alt="image" src="https://github.com/user-attachments/assets/aabaf591-78a4-44b8-9895-a96fe9cc1bcf" />
+
+(gráficos e informações das Sprints extraídos do Jira)
+
+## Sprint 3
+
+<img width="1547" height="762" alt="image" src="https://github.com/user-attachments/assets/ef574a1e-2633-4119-a632-c96928bf4dcf" />
+
+<img width="1587" height="257" alt="image" src="https://github.com/user-attachments/assets/aea46697-a777-46ce-bff9-3045b9f38ee5" />
+
+(gráficos e informações das Sprints extraídos do Jira)
 
 
-(Nesta seção serão inseridos os relatórios, gráficos e informações das Sprints extraídos do Jira.)
+
 
 ## **4. Transbordo de Tarefas**
 
